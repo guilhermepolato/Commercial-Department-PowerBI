@@ -32,7 +32,7 @@ O painel permite acompanhar indicadores de desempenho, analisar tendências e id
 
 ---
 
-## 🖼️ Dashboard
+## 📷 Dashboard
 
 ### Página Inicial
 
