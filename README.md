@@ -34,23 +34,23 @@ O painel permite acompanhar indicadores de desempenho, analisar tendências e id
 
 ## 📷 Dashboard
 
-### Página Inicial
+### 📊 Página Inicial
 
 ![Dashboard](imagem_1.png)
 
-### Narrativca Inteligente
+### 📊 Narrativa Inteligente
 
 ![Narrativca Inteligente](imagem_2.png)
 
-### Principais Influenciadores de Vendas
+### 📊 Principais Influenciadores de Vendas
 
 ![Principais Influenciadores de Vendas](imagem_3.png)
 
-### Faixas de Vendas por Categoria e Pontos de Venda
+### 📊 Faixas de Vendas por Categoria e Pontos de Venda
 
 ![Faixas de Vendas por Categoria e Pontos de Venda](imagem_4.png)
 
-### Performance dos Vendedores por Região
+### 📊 Performance dos Vendedores por Região
 
 ![Performance dos Vendedores por Região](imagem_5.png)
 
