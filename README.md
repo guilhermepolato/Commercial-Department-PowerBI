@@ -75,15 +75,6 @@ O painel permite acompanhar indicadores de desempenho, analisar tendências e id
 
 ---
 
-## 🚀 Como Utilizar
-
-1. Clone este repositório.
-2. Abra o arquivo `.pbix` utilizando o Power BI Desktop.
-3. Atualize a fonte de dados, se necessário.
-4. Explore os dashboards e indicadores.
-
----
-
 ## 📌 Melhorias Futuras
 
 - Implementação de análise de lucratividade
@@ -96,3 +87,7 @@ O painel permite acompanhar indicadores de desempenho, analisar tendências e id
 ## 👨‍💻 Autor
 
 **Guilherme Polato**
+
+Analista de Sistemas | Power BI | SQL | Python | Business Intelligence | Análise de Dados
+
+Projeto desenvolvido como parte do meu portfólio profissional, demonstrando aplicação de análise de dados para geração de insights e apoio à tomada de decisão.
